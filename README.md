@@ -183,16 +183,6 @@ CARLA2Real is released under the **MIT License**, with the copyright notices of 
 
 ## Acknowledgment
 
-This work was supported by the RoboSAPIENS project funded by the European Commission's Horizon Europe programme under grant agreement No. **101133807**.
+This work was developed in the context of **RoboSAPIENS — Robotic Safe Adaptation In unprecedented Situations**, funded by the European Union's **Horizon Europe** research and innovation programme under **grant agreement No. 101133807**. The project includes Aristotle University of Thessaloniki (AUTH) as a partner.
 
-This publication reflects the authors' views only. The European Commission is not responsible for any use that may be made of the information it contains.
-
-<p align="center">
-  <img src="assets/eu_funded.jpg" alt="Funded by the European Union" width="180"/>
-</p>
-<p align="center">
-  Learn more about <a href="https://robosapiens-eu.tech/" target="_blank"><strong>RoboSAPIENS</strong></a>.
-</p>
-<p align="center">
-  <img src="assets/robosapiens_robot.png" alt="RoboSAPIENS" width="80"/>
-</p>
+For more information, see the [RoboSAPIENS project](https://robosapiens-eu.tech/) and the [INTO-CPS Association on GitHub](https://github.com/INTO-CPS-Association).
