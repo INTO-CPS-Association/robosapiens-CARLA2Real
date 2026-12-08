@@ -1,6 +1,6 @@
 # RoboSAPIENS-CARLA2Real: Photorealism Enhancement for CARLA Simulation
 
-**CARLA2Real** is an open-source tool for reducing the simulation-to-reality (sim2real) appearance gap in the [CARLA simulator](https://carla.org/). It enhances simulated camera images using learning-based photorealism enhancement and provides facilities for creating synthetic datasets with synchronized annotations. The original implementation was developed by **Stefanos Pasios**, as part of master's thesis work at Aristotle University of Thessaloniki, and is presented in *CARLA2Real: A Tool for Reducing the Sim2real Appearance Gap in CARLA Simulator* (Pasios and Nikolaidis, 2025).
+**CARLA2Real** is an open-source tool for reducing the simulation-to-reality (sim2real) appearance gap in the [CARLA simulator](https://carla.org/). It enhances simulated camera images using learning-based photorealism enhancement and provides facilities for creating synthetic datasets with synchronized annotations. The original implementation is presented in *CARLA2Real: A Tool for Reducing the Sim2real Appearance Gap in CARLA Simulator* (Pasios and Nikolaidis, 2025).
 
 This **RoboSAPIENS** repository edition organizes the tool documentation for the INTO-CPS ecosystem while retaining the functionality and attribution of the [original CARLA2Real project](https://github.com/stefanos50/CARLA2Real).
 
