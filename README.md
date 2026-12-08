@@ -1,4 +1,4 @@
-# robosapiens-CARLA2Real
+# RoboSAPIENS-CARLA2Real: Photorealism Enhancement for CARLA Simulation
 
 **CARLA2Real** is a tool of the RoboSAPIENS project for reducing the simulation-to-reality (sim2real) appearance gap of the [CARLA simulator](https://carla.org/). It translates CARLA camera frames, in real time or offline, towards the look of real-world datasets (Cityscapes, KITTI, Mapillary Vistas, nuScenes) and exports synthetic datasets with synchronized annotations for training and evaluating perception models.
 
